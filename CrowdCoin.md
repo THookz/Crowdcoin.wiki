@@ -1,0 +1,1 @@
+Making for a peer-to-peer network that helps the process of crowdfunding get sped through and encrypted from the beginning to the end. Before TX-IDs are presented Crowdfunds are encrypted. Decentralized/Permissionless.
